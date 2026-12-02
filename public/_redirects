@@ -1,0 +1,11 @@
+# Old WordPress addresses -> current pages
+/services/deep-muscle-relaxation-massage/   /services/muscle-recovery-massage/           301
+/services/essential-oil-aroma-massage/      /services/relaxation-aromatherapy-massage/   301
+/services/thai-tranquility-therapy/         /services/healing-hawaiian-massage/          301
+/services/hot-stone-enjoyment-massage/      /services/revitalizing-hot-stone-massage/    301
+/services/indulgenes-for-two/               /services/indulgences-for-two-massage/       301
+/services/tension-relaxation-massage/       /services/swedish-massage/                   301
+/services/                                  /#services                                   301
+/contacts/                                  /#contacts                                   301
+/wp-admin/*                                 /                                            302
+/wp-login.php                               /                                            302

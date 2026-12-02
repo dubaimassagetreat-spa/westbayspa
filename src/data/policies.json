@@ -1,0 +1,637 @@
+{
+ "privacy-policy": {
+  "title": "Privacy Policy",
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Privacy Policy"
+   },
+   {
+    "t": "p",
+    "text": "At West Bay Spa, we respect your privacy and are committed to protecting the personal information you share with us. Whether you visit our website, contact our team, or book one of our massage or wellness treatments, we want you to understand how your information is collected, used, stored, and protected."
+   },
+   {
+    "t": "p",
+    "text": "By using https://westbayspa.ae/, you agree to the practices described in this Privacy Policy."
+   },
+   {
+    "t": "h",
+    "text": "Information You Share With Us"
+   },
+   {
+    "t": "p",
+    "text": "You may choose to share personal information when you enquire about our services, request an appointment, complete a contact form, or communicate with us by phone, WhatsApp, or email."
+   },
+   {
+    "t": "p",
+    "text": "Depending on your interaction with us, we may collect:"
+   },
+   {
+    "t": "p",
+    "text": "Your namePhone numberEmail addressPreferred appointment date and timeThe treatment or service you would like to bookAny additional information you choose to provide"
+   },
+   {
+    "t": "p",
+    "text": "Providing accurate information helps us respond to your enquiry, confirm appointments, and deliver the services you request."
+   },
+   {
+    "t": "h",
+    "text": "Information We Collect Automatically"
+   },
+   {
+    "t": "p",
+    "text": "When you browse our website, certain technical information is collected automatically to help us understand how visitors use the website and improve its performance."
+   },
+   {
+    "t": "p",
+    "text": "This information may include your IP address, browser type, operating system, device information, pages visited, referral source, approximate location based on your internet connection, and the amount of time spent on our website."
+   },
+   {
+    "t": "p",
+    "text": "This information is used to improve website functionality, maintain security, and enhance the overall browsing experience."
+   },
+   {
+    "t": "h",
+    "text": "How We Use Your Information"
+   },
+   {
+    "t": "p",
+    "text": "The information we collect allows us to manage bookings, respond to enquiries, process payments, and provide customer support."
+   },
+   {
+    "t": "p",
+    "text": "It also helps us improve our website, understand visitor behaviour, measure the effectiveness of our marketing campaigns, and maintain the security of our online services."
+   },
+   {
+    "t": "p",
+    "text": "If you choose to receive promotional updates from West Bay Spa, we may occasionally contact you by email or WhatsApp with information about new treatments, seasonal offers, or special promotions. You can stop receiving these communications at any time."
+   },
+   {
+    "t": "h",
+    "text": "Online Payments"
+   },
+   {
+    "t": "p",
+    "text": "Where online booking and payment are available, transactions are processed securely through trusted payment providers."
+   },
+   {
+    "t": "p",
+    "text": "West Bay Spa does not store complete debit or credit card information on its own systems. Payment details are securely processed by the payment provider used during checkout."
+   },
+   {
+    "t": "p",
+    "text": "If you require assistance with an online payment, please contact our team using the details provided below."
+   },
+   {
+    "t": "h",
+    "text": "Cookies"
+   },
+   {
+    "t": "p",
+    "text": "Our website uses cookies to improve website performance, remember certain preferences, analyse visitor activity, and support important website features."
+   },
+   {
+    "t": "p",
+    "text": "Cookies also help us understand how visitors interact with our website so we can continue improving the online experience."
+   },
+   {
+    "t": "p",
+    "text": "Further information is available in our Cookie Policy."
+   },
+   {
+    "t": "h",
+    "text": "Analytics and Advertising"
+   },
+   {
+    "t": "p",
+    "text": "West Bay Spa uses Google Analytics to understand how visitors interact with our website and identify opportunities for improvement."
+   },
+   {
+    "t": "p",
+    "text": "We may also use Meta Pixel and Google Ads Conversion Tracking to measure the performance of our advertising campaigns and better understand how visitors engage with our website after clicking an advertisement."
+   },
+   {
+    "t": "p",
+    "text": "These services operate under their own privacy policies and do not provide us with access to sensitive information such as payment card details or passwords."
+   },
+   {
+    "t": "h",
+    "text": "Sharing Your Information"
+   },
+   {
+    "t": "p",
+    "text": "West Bay Spa does not sell, rent, or trade your personal information."
+   },
+   {
+    "t": "p",
+    "text": "Your information may be shared with trusted service providers who assist us with appointment management, payment processing, website hosting, technical support, marketing, or other business operations. These providers receive only the information required to perform their services and are expected to protect it appropriately."
+   },
+   {
+    "t": "p",
+    "text": "We may also disclose information where required by law or when necessary to protect our legal rights, guests, employees, or business operations."
+   },
+   {
+    "t": "h",
+    "text": "Protecting Your Information"
+   },
+   {
+    "t": "p",
+    "text": "We use reasonable administrative, technical, and organisational measures to safeguard the personal information we collect against unauthorised access, misuse, disclosure, or alteration."
+   },
+   {
+    "t": "p",
+    "text": "While we work to maintain a secure online environment, no website or internet transmission can guarantee complete security. We encourage you to avoid sending sensitive information through unsecured communication channels."
+   },
+   {
+    "t": "h",
+    "text": "How Long We Keep Your Information"
+   },
+   {
+    "t": "p",
+    "text": "Personal information is retained only for as long as necessary to manage appointments, process payments, respond to enquiries, maintain business records, comply with legal obligations, or resolve disputes."
+   },
+   {
+    "t": "p",
+    "text": "When the information is no longer required, it is securely deleted or anonymised where appropriate."
+   },
+   {
+    "t": "h",
+    "text": "Your Privacy Choices"
+   },
+   {
+    "t": "p",
+    "text": "You may contact West Bay Spa at any time if you would like to:"
+   },
+   {
+    "t": "p",
+    "text": "Request access to the personal information we hold about you. Correct or update your information. Request deletion of your information where legally permitted. Withdraw your consent to receive promotional communications. Ask questions about this Privacy Policy."
+   },
+   {
+    "t": "p",
+    "text": "We will respond to your request within a reasonable timeframe."
+   },
+   {
+    "t": "h",
+    "text": "External Websites"
+   },
+   {
+    "t": "p",
+    "text": "Our website may include links to third-party websites or online services for your convenience."
+   },
+   {
+    "t": "p",
+    "text": "Once you leave the West Bay Spa website, the privacy practices of those websites are governed by their own policies. We encourage you to review those policies before providing personal information."
+   },
+   {
+    "t": "h",
+    "text": "Changes to This Privacy Policy"
+   },
+   {
+    "t": "p",
+    "text": "We may update this Privacy Policy to reflect changes to our website, services, business practices, or legal requirements."
+   },
+   {
+    "t": "p",
+    "text": "The latest version will always be available on this page together with the updated Last Updated date."
+   },
+   {
+    "t": "h",
+    "text": "Contact West Bay Spa"
+   },
+   {
+    "t": "p",
+    "text": "If you have any questions about this Privacy Policy or how your personal information is handled, please contact our team."
+   },
+   {
+    "t": "p",
+    "text": "West Bay Spa"
+   },
+   {
+    "t": "p",
+    "text": "West Bay Abu DhabiCorniche Road, Front of Radisson Blu HotelAl BateenAbu DhabiUnited Arab Emirates"
+   },
+   {
+    "t": "p",
+    "text": "Phone:+971 58 890 8121"
+   },
+   {
+    "t": "p",
+    "text": "Email:westbayspauae@gmail.com"
+   }
+  ]
+ },
+ "terms-of-use": {
+  "title": "Terms of Use",
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Terms of Use"
+   },
+   {
+    "t": "p",
+    "text": "These Terms of Use explain the conditions for using the West Bay Spa website and requesting our massage, wellness, and spa services. They apply whenever you browse our website, contact our team, or request an appointment."
+   },
+   {
+    "t": "p",
+    "text": "By accessing or using https://westbayspa.ae/, you agree to these Terms of Use. If you do not agree with any part of these terms, please discontinue using our website and online services."
+   },
+   {
+    "t": "h",
+    "text": "Using Our Website"
+   },
+   {
+    "t": "p",
+    "text": "The West Bay Spa website is designed to help visitors explore our treatments, learn about our services, contact our team, and request appointments."
+   },
+   {
+    "t": "p",
+    "text": "You may use this website for personal and lawful purposes only. Any activity that interferes with the operation or security of the website, attempts to gain unauthorised access, introduces harmful software, or disrupts other visitors' experience is not permitted."
+   },
+   {
+    "t": "p",
+    "text": "While we regularly update our website, treatment availability, therapist schedules, prices, opening hours, and promotional offers may change without prior notice."
+   },
+   {
+    "t": "h",
+    "text": "Booking Appointments"
+   },
+   {
+    "t": "p",
+    "text": "Appointments can be requested through our website, phone, WhatsApp, email, or any other booking method offered by West Bay Spa."
+   },
+   {
+    "t": "p",
+    "text": "Submitting a booking request does not automatically confirm your appointment. A booking is confirmed only after you receive confirmation from our team."
+   },
+   {
+    "t": "p",
+    "text": "To help every guest enjoy the full treatment experience, we recommend arriving a few minutes before your scheduled appointment. If you arrive late, your treatment time may be adjusted to avoid delaying other guests."
+   },
+   {
+    "t": "p",
+    "text": "If you need to change your appointment, please contact us as early as possible so we can assist you."
+   },
+   {
+    "t": "h",
+    "text": "Prices and Payments"
+   },
+   {
+    "t": "p",
+    "text": "Unless stated otherwise, all prices displayed on our website are shown in United Arab Emirates Dirhams (AED)."
+   },
+   {
+    "t": "p",
+    "text": "Treatment prices, promotional offers, service availability, and package details may change without prior notice."
+   },
+   {
+    "t": "p",
+    "text": "Where online payments are available, transactions are processed securely through trusted payment providers. West Bay Spa does not store complete debit or credit card information on its own systems."
+   },
+   {
+    "t": "p",
+    "text": "Payment is required before or at the time your treatment is provided unless another arrangement has been confirmed."
+   },
+   {
+    "t": "h",
+    "text": "Health Information"
+   },
+   {
+    "t": "p",
+    "text": "Massage and wellness treatments may not be suitable for every guest."
+   },
+   {
+    "t": "p",
+    "text": "Before your treatment begins, please let your therapist know about any medical conditions, allergies, pregnancy, recent surgery, injuries, skin sensitivities, or other health concerns that may affect your treatment."
+   },
+   {
+    "t": "p",
+    "text": "Providing accurate information allows us to recommend suitable treatments and provide a safe and comfortable experience."
+   },
+   {
+    "t": "p",
+    "text": "Where appropriate, West Bay Spa may recommend changing or postponing a treatment if it is not suitable based on the information provided."
+   },
+   {
+    "t": "p",
+    "text": "Our services are intended to support relaxation and general wellbeing and should not be considered a substitute for professional medical advice."
+   },
+   {
+    "t": "h",
+    "text": "Guest Responsibilities"
+   },
+   {
+    "t": "p",
+    "text": "To help us provide a comfortable environment for everyone, we ask that you:"
+   },
+   {
+    "t": "p",
+    "text": "Provide accurate booking information. Arrive on time for your appointment. Inform your therapist of any relevant health conditions. Treat our therapists, employees, and other guests with courtesy and respect. Follow reasonable guidance provided during your visit."
+   },
+   {
+    "t": "p",
+    "text": "West Bay Spa reserves the right to refuse or discontinue a service if behaviour is abusive, threatening, inappropriate, or creates an unsafe environment for guests or employees."
+   },
+   {
+    "t": "h",
+    "text": "Promotions and Special Offers"
+   },
+   {
+    "t": "p",
+    "text": "West Bay Spa may introduce seasonal promotions, treatment packages, or limited-time offers throughout the year."
+   },
+   {
+    "t": "p",
+    "text": "Unless specifically stated otherwise, promotional offers cannot be combined with other discounts and remain subject to availability and any additional conditions that apply to the promotion."
+   },
+   {
+    "t": "p",
+    "text": "West Bay Spa reserves the right to modify or withdraw promotional offers without prior notice."
+   },
+   {
+    "t": "h",
+    "text": "Website Content"
+   },
+   {
+    "t": "p",
+    "text": "All content published on this website, including text, photographs, graphics, logos, treatment descriptions, videos, branding, and website design, belongs to West Bay Spa unless otherwise stated."
+   },
+   {
+    "t": "p",
+    "text": "No content from this website may be copied, reproduced, distributed, modified, published, or used for commercial purposes without our prior written permission."
+   },
+   {
+    "t": "h",
+    "text": "Third-Party Websites"
+   },
+   {
+    "t": "p",
+    "text": "For your convenience, our website may contain links to third-party websites or online services."
+   },
+   {
+    "t": "p",
+    "text": "West Bay Spa is not responsible for the content, availability, security, or privacy practices of websites we do not own or control. Once you leave our website, the policies of those websites will apply."
+   },
+   {
+    "t": "h",
+    "text": "Limitation of Liability"
+   },
+   {
+    "t": "p",
+    "text": "We make every reasonable effort to keep our website accurate, secure, and available. However, uninterrupted access cannot always be guaranteed, and occasional technical issues may occur."
+   },
+   {
+    "t": "p",
+    "text": "To the fullest extent permitted by applicable law, West Bay Spa is not responsible for delays, temporary interruptions, technical failures, or circumstances beyond our reasonable control."
+   },
+   {
+    "t": "p",
+    "text": "Nothing in these Terms of Use limits any legal rights that cannot be excluded under the laws of the United Arab Emirates."
+   },
+   {
+    "t": "h",
+    "text": "Changes to These Terms"
+   },
+   {
+    "t": "p",
+    "text": "These Terms of Use may be updated from time to time to reflect changes to our website, services, business operations, or legal requirements."
+   },
+   {
+    "t": "p",
+    "text": "The latest version will always be available on this page together with the revised Last Updated date."
+   },
+   {
+    "t": "h",
+    "text": "Governing Law"
+   },
+   {
+    "t": "p",
+    "text": "These Terms of Use are governed by the laws of the United Arab Emirates."
+   },
+   {
+    "t": "p",
+    "text": "Any dispute relating to these Terms of Use or the use of this website shall be subject to the jurisdiction of the competent courts of Abu Dhabi, United Arab Emirates."
+   },
+   {
+    "t": "h",
+    "text": "Contact West Bay Spa"
+   },
+   {
+    "t": "p",
+    "text": "If you have any questions about these Terms of Use, please contact our team."
+   },
+   {
+    "t": "p",
+    "text": "West Bay Spa"
+   },
+   {
+    "t": "p",
+    "text": "West Bay Abu DhabiCorniche Road, Front of Radisson Blu HotelAl BateenAbu DhabiUnited Arab Emirates"
+   },
+   {
+    "t": "p",
+    "text": "Opening Hours: 10:00 AM – 02:00 AM"
+   },
+   {
+    "t": "p",
+    "text": "Phone: +971 58 890 8121"
+   },
+   {
+    "t": "p",
+    "text": "Email: westbayspauae@gmail.com"
+   }
+  ]
+ },
+ "cookie-policy": {
+  "title": "Cookie Policy",
+  "blocks": [
+   {
+    "t": "h",
+    "text": "Cookie Policy"
+   },
+   {
+    "t": "p",
+    "text": "West Bay Spa uses cookies and similar technologies to help our website function properly, improve your browsing experience, and better understand how visitors interact with our website. This Cookie Policy explains the types of cookies we use, why we use them, and how you can manage your cookie preferences."
+   },
+   {
+    "t": "p",
+    "text": "By continuing to use https://westbayspa.ae/, you agree to the use of cookies as described in this policy unless you choose to manage or disable them through your browser or cookie settings."
+   },
+   {
+    "t": "h",
+    "text": "What Are Cookies?"
+   },
+   {
+    "t": "p",
+    "text": "Cookies are small text files stored on your computer, smartphone, tablet, or other device when you visit a website. They allow websites to remember certain information about your visit, helping pages load correctly and making future visits more convenient."
+   },
+   {
+    "t": "p",
+    "text": "Some cookies are deleted when you close your browser, while others remain on your device until they expire or are removed."
+   },
+   {
+    "t": "h",
+    "text": "Why We Use Cookies"
+   },
+   {
+    "t": "p",
+    "text": "West Bay Spa uses cookies to keep our website running smoothly, remember visitor preferences, improve website performance, understand how visitors use our website, and measure the effectiveness of our marketing activities."
+   },
+   {
+    "t": "p",
+    "text": "The information collected helps us maintain a reliable website and continue improving the experience we provide to our visitors."
+   },
+   {
+    "t": "h",
+    "text": "Types of Cookies We Use"
+   },
+   {
+    "t": "h",
+    "text": "Essential Cookies"
+   },
+   {
+    "t": "p",
+    "text": "Essential cookies help the website operate correctly. They support important features such as page navigation, website security, contact forms, and appointment requests."
+   },
+   {
+    "t": "p",
+    "text": "Without these cookies, some parts of the website may not function as intended."
+   },
+   {
+    "t": "h",
+    "text": "Analytics Cookies"
+   },
+   {
+    "t": "p",
+    "text": "We use Google Analytics to understand how visitors use our website."
+   },
+   {
+    "t": "p",
+    "text": "Analytics cookies provide information about website traffic, the pages visitors view most often, how long they remain on the website, and how they navigate between pages. This information helps us improve website performance and the overall user experience."
+   },
+   {
+    "t": "p",
+    "text": "The information collected is presented in an aggregated format and does not directly identify individual visitors."
+   },
+   {
+    "t": "h",
+    "text": "Advertising Cookies"
+   },
+   {
+    "t": "p",
+    "text": "West Bay Spa uses Meta Pixel and Google Ads Conversion Tracking to measure the effectiveness of our advertising campaigns."
+   },
+   {
+    "t": "p",
+    "text": "These cookies help us understand whether visitors reach our website through online advertisements and how they interact with our website after arriving."
+   },
+   {
+    "t": "p",
+    "text": "This information helps us improve our marketing activities and provide more relevant content to future visitors."
+   },
+   {
+    "t": "h",
+    "text": "Functional Cookies"
+   },
+   {
+    "t": "p",
+    "text": "Functional cookies remember certain settings and preferences that improve your browsing experience."
+   },
+   {
+    "t": "p",
+    "text": "These cookies help make future visits more convenient while supporting the normal operation of our website."
+   },
+   {
+    "t": "h",
+    "text": "Third-Party Services"
+   },
+   {
+    "t": "p",
+    "text": "Some cookies are placed by trusted third-party services that support our website and help us understand its performance."
+   },
+   {
+    "t": "p",
+    "text": "These services may include:"
+   },
+   {
+    "t": "ul",
+    "items": [
+     "Google Analytics",
+     "Google Ads",
+     "Meta Pixel"
+    ]
+   },
+   {
+    "t": "p",
+    "text": "Each provider manages its own cookies according to its own privacy practices. We encourage you to review their privacy policies if you would like more information about how they collect and process information."
+   },
+   {
+    "t": "h",
+    "text": "Managing Your Cookie Preferences"
+   },
+   {
+    "t": "p",
+    "text": "Most internet browsers allow you to control cookies through their settings."
+   },
+   {
+    "t": "p",
+    "text": "You can choose to accept, block, or delete cookies at any time. Many browsers also allow you to receive a notification before cookies are stored on your device."
+   },
+   {
+    "t": "p",
+    "text": "Where available, you may also update your preferences through our Cookie Settings tool."
+   },
+   {
+    "t": "p",
+    "text": "Please note that disabling certain cookies may affect the functionality of some parts of our website."
+   },
+   {
+    "t": "h",
+    "text": "Changes to This Cookie Policy"
+   },
+   {
+    "t": "p",
+    "text": "We may update this Cookie Policy to reflect changes to our website, the technologies we use, or applicable legal requirements."
+   },
+   {
+    "t": "p",
+    "text": "The latest version will always be published on this page together with the updated Last Updated date."
+   },
+   {
+    "t": "h",
+    "text": "Related Policies"
+   },
+   {
+    "t": "p",
+    "text": "This Cookie Policy should be read together with our Privacy Policy and Terms of Use. These pages explain how personal information is handled, how our website operates, and the conditions that apply when using our online services."
+   },
+   {
+    "t": "h",
+    "text": "Contact West Bay Spa"
+   },
+   {
+    "t": "p",
+    "text": "If you have any questions about this Cookie Policy or the way cookies are used on our website, please contact our team."
+   },
+   {
+    "t": "p",
+    "text": "West Bay Spa"
+   },
+   {
+    "t": "p",
+    "text": "West Bay Abu DhabiCorniche Road, Front of Radisson Blu HotelAl BateenAbu DhabiUnited Arab Emirates"
+   },
+   {
+    "t": "p",
+    "text": "Opening Hours: 10:00 AM – 02:00 AM"
+   },
+   {
+    "t": "p",
+    "text": "Phone: +971 58 890 8121"
+   },
+   {
+    "t": "p",
+    "text": "Email: westbayspauae@gmail.com"
+   }
+  ]
+ }
+}
