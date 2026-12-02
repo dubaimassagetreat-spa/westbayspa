@@ -23,7 +23,7 @@ export default function Layout({ children }) {
       <header className="header">
         <div className="header-bar">
           <Link to="/" className="logo" aria-label="WestBay SPA home">
-            <img src="/img/logo.png" alt="WestBay SPA | Massage Center Abu Dhabi" width="400" height="305" />
+            <img src="/img/logo.webp" alt="WestBay SPA | Massage Center Abu Dhabi" width="240" height="183" />
           </Link>
           <nav className={open ? 'nav open' : 'nav'} aria-label="Main menu">
             {nav.map(([to, label]) => (
@@ -44,7 +44,7 @@ export default function Layout({ children }) {
       <footer className="footer" id="contacts">
         <div className="wrap footer-grid">
           <div>
-            <img className="footer-logo" src="/img/logo.png" alt="WestBay SPA" width="400" height="305" loading="lazy" />
+            <img className="footer-logo" src="/img/logo.webp" alt="WestBay SPA" width="240" height="183" loading="lazy" />
             <p className="social">
               <a href={SITE.facebook} target="_blank" rel="noopener noreferrer">Facebook</a>
               <a href={SITE.instagram} target="_blank" rel="noopener noreferrer">Instagram</a>

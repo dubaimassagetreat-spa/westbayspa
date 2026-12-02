@@ -5,7 +5,13 @@ import { pathToFileURL } from 'node:url'
 
 const dist = path.resolve('dist')
 const { render, routes, metaFor, SITE } = await import(pathToFileURL(path.resolve('dist-ssr/entry-server.js')))
-const template = fs.readFileSync(path.join(dist, 'index.html'), 'utf8')
+let template = fs.readFileSync(path.join(dist, 'index.html'), 'utf8')
+// Inline the stylesheet (it is small) so that no request blocks the first paint, and preload the two main fonts.
+template = template.replace(/<link rel="stylesheet"[^>]*href="(\/assets\/[^"]+\.css)"[^>]*>/, (_, href) => {
+  const fonts = fs.readdirSync(path.join(dist, 'assets')).filter((f) => /^(philosopher-latin-400|dm-sans-latin-400)-normal-.*\.woff2$/.test(f))
+  const preload = fonts.map((f) => `<link rel="preload" as="font" type="font/woff2" href="/assets/${f}" crossorigin />`).join('')
+  return `${preload}<style>${fs.readFileSync(path.join(dist, href), 'utf8')}</style>`
+})
 const esc = (s) => s.replace(/&/g, '&amp;').replace(/"/g, '&quot;').replace(/</g, '&lt;')
 
 const jsonLd = {
@@ -26,6 +32,7 @@ const page = (url) => {
     `<meta property="og:type" content="website" />`,
     `<meta property="og:url" content="${canonical}" />`,
     `<meta property="og:image" content="${SITE.url}/img/about.webp" />`,
+    url === '/' && '<link rel="preload" as="image" href="/img/hero-poster-800.webp" imagesrcset="/img/hero-poster-800.webp 800w, /img/hero-poster.webp 1600w" imagesizes="100vw" fetchpriority="high" />',
     url === '/' && `<script type="application/ld+json">${JSON.stringify(jsonLd).replace(/</g, '\\u003c')}</script>`,
   ].filter(Boolean).join('\n    ')
   return template.replace('<!--head-->', head).replace('<!--app-->', render(url))

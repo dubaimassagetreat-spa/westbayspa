@@ -1,7 +1,7 @@
 import React, { useState, useEffect } from 'react'
 import { galleryCount } from '../site.js'
 
-const src = (n) => `/img/gallery/${String(n).padStart(2, '0')}.webp`
+const src = (n, thumb) => `/img/gallery/${thumb ? 'thumbs/' : ''}${String(n).padStart(2, '0')}.webp`
 
 export default function Gallery() {
   const [active, setActive] = useState(0)
@@ -22,7 +22,7 @@ export default function Gallery() {
       <div className="gallery">
         {Array.from({ length: galleryCount }, (_, i) => i + 1).map((n) => (
           <button key={n} onClick={() => setActive(n)} aria-label={`Open photo ${n}`}>
-            <img src={src(n)} alt="WestBay SPA Abu Dhabi gallery" loading="lazy" width="1080" height="1080" />
+            <img src={src(n, true)} alt="WestBay SPA Abu Dhabi gallery" loading="lazy" width="480" height="480" />
           </button>
         ))}
       </div>

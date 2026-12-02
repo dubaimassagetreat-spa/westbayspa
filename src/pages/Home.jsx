@@ -1,14 +1,28 @@
-import React from 'react'
+import React, { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { SITE, services, therapistsHome } from '../site.js'
+
+// The background video is decorative and heavy, so it is attached only after the page has loaded.
+function HeroVideo() {
+  const [show, setShow] = useState(false)
+  useEffect(() => {
+    if (window.matchMedia('(prefers-reduced-motion: reduce)').matches || navigator.connection?.saveData) return
+    let t
+    const start = () => { t = setTimeout(() => setShow(true), 2500) }
+    if (document.readyState === 'complete') start()
+    else window.addEventListener('load', start, { once: true })
+    return () => { clearTimeout(t); window.removeEventListener('load', start) }
+  }, [])
+  if (!show) return null
+  return <video autoPlay muted loop playsInline preload="auto" aria-hidden="true" src="/img/hero.mp4" />
+}
 
 export default function Home() {
   return (
     <>
       <section className="hero">
-        <video autoPlay muted loop playsInline poster="/img/hero-poster.webp" aria-hidden="true">
-          <source src="/img/hero.mp4" type="video/mp4" />
-        </video>
+        <img className="hero-bg" src="/img/hero-poster-800.webp" srcSet="/img/hero-poster-800.webp 800w, /img/hero-poster.webp 1600w" sizes="100vw" alt="" width="1600" height="792" fetchpriority="high" decoding="async" />
+        <HeroVideo />
         <div className="hero-text">
           <p className="eyebrow">Territory of pleasure</p>
           <h1>WestBay SPA <span>Massage Center in Abu Dhabi</span></h1>
@@ -34,7 +48,7 @@ export default function Home() {
           {services.map((s) => (
             <Link className="card" key={s.slug} to={`/services/${s.slug}/`}>
               {s.image ? (
-                <img src={`/img/services/${s.slug}.webp`} alt={`${s.title} at WestBay SPA Abu Dhabi`} loading="lazy" width="600" height="600" />
+                <img src={`/img/services/${s.slug}.webp`} alt={`${s.title} at WestBay SPA Abu Dhabi`} loading="lazy" width="640" height="640" />
               ) : (
                 <div className="card-noimg" aria-hidden="true" />
               )}
