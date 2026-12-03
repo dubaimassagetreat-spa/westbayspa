@@ -3,7 +3,7 @@ import { Link, useLocation } from 'react-router-dom'
 import { SITE, services } from './site.js'
 
 const nav = [
-  ['/', 'Home'], ['/#about', 'About Us'], ['/#services', 'Services'],
+  ['/', 'Home'], ['/#about', 'About Us'], ['/#services', 'Services'], ['/#prices', 'Prices'],
   ['/our-therapists/', 'Therapists'], ['/gallery/', 'Gallery'], ['/#contacts', 'Contacts'],
 ]
 
@@ -53,7 +53,7 @@ export default function Layout({ children }) {
           <div>
             <h2>Quick Links</h2>
             <ul>
-              {nav.slice(0, 5).map(([to, label]) => (
+              {nav.slice(0, 6).map(([to, label]) => (
                 <li key={to}><Link to={to}>{label}</Link></li>
               ))}
               <li><Link to="/cookie-policy/">Cookie Policy</Link></li>

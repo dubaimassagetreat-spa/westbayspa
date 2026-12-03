@@ -18,7 +18,7 @@ const jsonLd = {
   '@context': 'https://schema.org', '@type': 'DaySpa', name: SITE.name, url: SITE.url + '/',
   telephone: '+971588908121', email: SITE.email, image: SITE.url + '/img/about.webp',
   address: { '@type': 'PostalAddress', streetAddress: 'Corniche Rd, Al Bateen', addressLocality: 'Abu Dhabi', addressCountry: 'AE' },
-  openingHours: 'Mo-Su 10:00-03:00', sameAs: [SITE.facebook, SITE.instagram],
+  openingHours: 'Mo-Su 10:00-03:00', sameAs: [SITE.facebook, SITE.instagram], priceRange: 'AED 470 – 1,890',
 }
 
 const page = (url) => {

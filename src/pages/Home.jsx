@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from 'react'
 import { Link } from 'react-router-dom'
 import { SITE, services, therapistsHome } from '../site.js'
+import { PriceRows, fromPrice, PRICE_NOTE } from '../Prices.jsx'
 
 // The background video is decorative and heavy, so it is attached only after the page has loaded.
 function HeroVideo() {
@@ -53,13 +54,30 @@ export default function Home() {
                 <div className="card-noimg" aria-hidden="true" />
               )}
               <h3>{s.title}</h3>
+              <p className="card-price">from <strong>{fromPrice(s).toLocaleString('en-US')} AED</strong></p>
               <span className="more">Show more</span>
             </Link>
           ))}
         </div>
       </section>
 
-      <section className="band" id="therapists">
+      <section className="band" id="prices">
+        <div className="wrap">
+          <h2>Price List</h2>
+          <div className="price-list">
+            {services.map((s) => (
+              <div className="price-item" key={s.slug}>
+                <h3><Link to={`/services/${s.slug}/`}>{s.title}</Link></h3>
+                <PriceRows prices={s.prices} />
+              </div>
+            ))}
+          </div>
+          <p className="price-note">{PRICE_NOTE}</p>
+          <p className="center"><a className="btn" href={SITE.whatsapp} target="_blank" rel="noopener noreferrer">Book on WhatsApp</a></p>
+        </div>
+      </section>
+
+      <section className="therapists-sec" id="therapists">
         <div className="wrap">
           <h2>Come to Experience the Secret of Relaxation</h2>
           <div className="people">

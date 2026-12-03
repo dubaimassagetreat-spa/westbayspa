@@ -2,6 +2,7 @@ import React from 'react'
 import { Link, useParams } from 'react-router-dom'
 import { SITE, services } from '../site.js'
 import NotFound from './NotFound.jsx'
+import { PriceRows, PRICE_NOTE } from '../Prices.jsx'
 
 export default function Service() {
   const { slug } = useParams()
@@ -10,6 +11,10 @@ export default function Service() {
   return (
     <article className="wrap page service">
       <h1>{s.title}</h1>
+      <div className="service-prices">
+        <PriceRows prices={s.prices} />
+        <p className="price-note">{PRICE_NOTE}</p>
+      </div>
       <div className="service-body">
         {s.image && <img src={`/img/services/${s.slug}.webp`} alt={`${s.title} at WestBay SPA Abu Dhabi`} width="800" height="800" />}
         <div>
