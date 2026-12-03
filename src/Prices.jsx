@@ -6,7 +6,7 @@ export const PRICE_NOTE = 'All prices are in UAE dirham and are inclusive of all
 
 export const fromPrice = (s) => Math.min(...s.prices.map((p) => p.price))
 
-// One line per duration: "60 min  ~~725~~ 650 AED"
+// One line per duration: "60 min  650 AED". A crossed-out "old" price is shown only if set.
 export function PriceRows({ prices }) {
   return (
     <ul className="price-rows">
