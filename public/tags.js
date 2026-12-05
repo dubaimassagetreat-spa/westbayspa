@@ -27,7 +27,7 @@ function gtag() { dataLayer.push(arguments); }
     });
   }
   events.forEach(function (e) { window.addEventListener(e, start, { passive: true }); });
-  function later() { setTimeout(start, 5000); }
+  function later() { setTimeout(start, 0); }
   if (document.readyState === 'complete') later();
   else window.addEventListener('load', later);
 })();
